@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm @nobbykaonza-oss
 
-<!--
-**nobbykaonza-oss/nobbykaonza-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌪️ Lead Maintainer of Cyclone-Core
+I am a builder focused on creating high-performance, open-source infrastructure for community management. 
 
-Here are some ideas to get you started:
+### 🚀 Current Focus
+I am currently developing **Cyclone-Core**, a document-intelligent HTTP framework designed to help independent maintainers and non-profits scale their operations without expensive enterprise tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ The "Vibe Coding" Philosophy
+I believe in bridging the gap between vision and code through AI-human collaboration. I use Claude as my architectural partner to build robust, scalable Python systems.
+
+- 🌱 Currently mastering: Modular Python Architecture & HTTP/2 Protocols
+- 🔭 Working on: Refactoring Cyclone-Core for PyPI distribution
+- 📫 How to reach me: [Your Email or leave blank]
